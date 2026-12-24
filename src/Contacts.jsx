@@ -62,7 +62,7 @@ import { useState } from 'react'
 import './Contacts.css'
 
 export default function Contacts() {
-    const [contacts, setContacts] = useState([{ id: 1, name: "amira", phone: "147852" }])
+    const [contacts, setContacts] = useState([{ id: ", name: "", phone: "" }])
     const [name, setName] = useState("")
     const [phone, setPhone] = useState("")
 
